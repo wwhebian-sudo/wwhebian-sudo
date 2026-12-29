@@ -19,6 +19,7 @@ M5Stack 开源爱好者，主要折腾两类项目：
 ### 应用商店投稿 / 主力应用
 | 仓库 | 简介 |
 |---|---|
+| [ZeroNet](https://github.com/wwhebian-sudo/ZeroNet) | 口袋有线网络与运维诊断工具（LLDP/CDP、ARP 守护、Multi-Ping、DNS 对比、抓包、中英双语） |
 | [ZeroMedia](https://github.com/wwhebian-sudo/ZeroMedia) | 极简暗色口袋媒体中心（本地音视频 / QQ 音乐 / 百度网盘 / 电台 / 电子书） |
 | [ZeroDex](https://github.com/wwhebian-sudo/ZeroDex) | 离线口袋目标检测图鉴（NanoDet-Plus-m 320，80 类中文 COCO） |
 | [ZeroBook](https://github.com/wwhebian-sudo/ZeroBook) | 快速口袋电子书与漫画阅读器（20+ 格式、CJK 排版、局域网传书） |
@@ -27,8 +28,9 @@ M5Stack 开源爱好者，主要折腾两类项目：
 | [zero-flasher](https://github.com/wwhebian-sudo/zero-flasher) | 便携双语 ESP32 固件烧录器（每日自动同步 M5Burner 目录） |
 | [BenchDeck](https://github.com/wwhebian-sudo/BenchDeck) | 口袋 PC 遥测屏、宏按键台与便携串口监视器 |
 | [zero-manager](https://github.com/wwhebian-sudo/zero-manager) | 零基础友好的双语应用管理器与系统守护工具 |
-| [ZeroPad](https://github.com/wwhebian-sudo/ZeroPad) | 无线迷你 Stream Deck（4×10 按键，UDP 自动发现 + Web 键位编辑器） |
+| [ZeroPad](https://github.com/wwhebian-sudo/ZeroPad) | 无线迷你 Stream Deck（4×10 按键、UDP 自动发现、内置局域网 PC 伴侣下载与引导页） |
 | [ZeroDeck](https://github.com/wwhebian-sudo/ZeroDeck) | 320×170 战术口袋多功能工具（原生 `/dev/fb0` + `tca8418c` evdev） |
+| [zerotheme-store](https://github.com/wwhebian-sudo/zerotheme-store) | CardputerZero 320×170 主题商店 |
 
 ### 汉化与补丁
 - [bruce-cn](https://github.com/wwhebian-sudo/bruce-cn) — Bruce 安全工具箱 CardputerZero 简体中文汉化版
