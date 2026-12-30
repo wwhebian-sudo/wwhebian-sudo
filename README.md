@@ -19,6 +19,9 @@ M5Stack 开源爱好者，主要折腾两类项目：
 ### 应用商店投稿 / 主力应用
 | 仓库 | 简介 |
 |---|---|
+| [ZeroXiaoZhi](https://github.com/wwhebian-sudo/ZeroXiaoZhi) | 中英双语连续对话小智 AI 语音终端（扫码绑定、MCP 语音控机、气泡/大字/时钟、番茄钟） |
+| [ZeroStock](https://github.com/wwhebian-sudo/ZeroStock) | 中英双语口袋盯盘终端（A股/港股/美股、分时/K线、模拟持仓、到价预警） |
+| [ZeroCal](https://github.com/wwhebian-sudo/ZeroCal) | 中英双语天气、7 日预报、万年历黄历、倒计时与 StandBy 桌面时钟 |
 | [ZeroNet](https://github.com/wwhebian-sudo/ZeroNet) | 口袋有线网络与运维诊断工具（LLDP/CDP、ARP 守护、Multi-Ping、DNS 对比、抓包、中英双语） |
 | [ZeroMedia](https://github.com/wwhebian-sudo/ZeroMedia) | 极简暗色口袋媒体中心（本地音视频 / QQ 音乐 / 百度网盘 / 电台 / 电子书） |
 | [ZeroDex](https://github.com/wwhebian-sudo/ZeroDex) | 离线口袋目标检测图鉴（NanoDet-Plus-m 320，80 类中文 COCO） |
