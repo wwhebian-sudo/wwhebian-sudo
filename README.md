@@ -1,5 +1,12 @@
 # Hi, I'm `wwhebian-sudo` 👋
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Focus-M5Stack%20%26%20CardputerZero-2563eb?style=flat-square" alt="Focus">
+  <img src="https://img.shields.io/badge/Platform-ARM64%20Linux%20%7C%20ESP32-0d9488?style=flat-square" alt="Platform">
+  <img src="https://img.shields.io/badge/License-MIT-7c3aed?style=flat-square" alt="License">
+  <img src="https://komarev.com/ghpvc/?username=wwhebian-sudo&style=flat-square&color=0ea5e9&label=Views" alt="Profile Views">
+</p>
+
 M5Stack open-source maker, mainly building two families of projects:  
 M5Stack 开源爱好者，主要折腾两类项目：
 
@@ -85,3 +92,12 @@ M5Stack 开源爱好者，主要折腾两类项目：
 - [fushengji-m5stickc](https://github.com/wwhebian-sudo/fushengji-m5stickc) — Text survival game · 浮生记文字生存游戏
 - [morse-key](https://github.com/wwhebian-sudo/morse-key) — Morse code trainer · 摩斯电码练习器
 - [tk3-timer](https://github.com/wwhebian-sudo/tk3-timer) — TK3 flip timer simulator (MicroPython) · 翻转计时器模拟器
+
+---
+
+## 📊 GitHub Stats / 数据概览
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=wwhebian-sudo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Hebian GitHub Stats">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wwhebian-sudo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+</p>
